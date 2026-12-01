@@ -5,7 +5,7 @@ load_dotenv()
 
 api_key = os.getenv("OPENAI_API_KEY")
 
-if api_key:
-    print("API key loaded sucessfully")
+if not api_key or api_key == "your_api_key_here":
+    print("API key is missing or still a placeholder")
 else:
-    print("API key not found")
+    print("API key loaded successfully. Value hidden.")
