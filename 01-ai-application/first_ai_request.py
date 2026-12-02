@@ -1,13 +1,13 @@
-from dotenv import load_dotenv
 from openai import OpenAI
 
-load_dotenv()
-
-client = OpenAI()
+client = OpenAI(
+    base_url="http://localhost:11434/v1",
+    api_key="ollama"
+)
 
 response = client.responses.create(
-    model="gpt-6.2-astra",
-    input="Explain what an AI Business Assistant does in two simple sentences."
+    model="llama3.2:1b",
+    input="Explain what an AI Business Assistant does in exactly two sentences."
 )
 
 print(response.output_text)
