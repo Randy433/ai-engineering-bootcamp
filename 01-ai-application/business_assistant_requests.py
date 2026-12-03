@@ -34,7 +34,7 @@ data = {
 }
 
 try:
-    response = requests.post(url, json=data, timeout=120)
+    response = requests.post(url, json=data, timeout=300)
     response.raise_for_status()
 
     # Convert the JSON response into a dictionary
@@ -43,6 +43,7 @@ try:
     # Display the AI response
     print("\nAI Business Assistant:")
     print(result["message"]["content"])
+    
 except requests.exceptions.ConnectionError:
     print("Error: Could not connect to Ollama. Is Ollama running?")
 

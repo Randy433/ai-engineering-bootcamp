@@ -65,3 +65,36 @@ Each project follows a guided development process:
 ---
 
 **Goal:** Build practical AI engineering skills through consistent learning, implementation, and documentation.
+
+
+## Day 2 — First AI Application and API Integration
+
+**Status:** Completed
+
+### What I learned
+- AI Engineering fundamentals and LLM inference.
+- How AI applications communicate with LLMs through APIs.
+- HTTP methods, endpoints, JSON and API authentication.
+- Using the OpenAI SDK to connect Python to an LLM.
+- Using the Requests library to make direct HTTP requests.
+- Running local LLMs with Ollama.
+- Handling connection errors, timeouts and HTTP errors.
+
+### Project: Nigerian AI Business Assistant
+
+Built an initial AI Business Assistant for Nigerian small businesses using:
+
+- Python
+- Ollama
+- Llama 3.2 (1B)
+- OpenAI Python SDK
+- Requests
+
+### Project files
+
+- `01-ai-application/business_assistant.py`
+- `01-ai-application/business_assistant_requests.py`
+
+### Learning notes
+
+[Day 2 Learning Notes](docs/learning-notes/day-02.md)
