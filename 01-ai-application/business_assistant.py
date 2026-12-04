@@ -40,3 +40,6 @@ response = client.chat.completions.create(
 
 print("\nAI Business Assistant:")
 print(response.choices[0].message.content)
+
+
+
