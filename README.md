@@ -14,7 +14,7 @@ A hands-on learning journey focused on developing practical AI engineering skill
 ## Technology Stack
 
 - Python
-- OpenAI API
+- Ollama API
 - FastAPI
 - SQLite
 - Git and GitHub
