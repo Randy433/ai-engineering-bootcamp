@@ -43,3 +43,64 @@ The AI Business Assistant now has input validation, a more focused system prompt
 ### Next
 - Add automated tests for the response-handling function.
 - Continue improving application reliability.
+
+
+## Task 5: Automated Testing with Python `unittest`
+
+### Objective
+Test the AI Business Assistant's response validation and API request handling automatically, without depending on a live Ollama server.
+
+### Concepts learned
+
+- **`unittest`:** Python's built-in framework for writing and running automated tests.
+- **`TestCase`:** Base class for creating test cases.
+- **`assertEqual()`:** Checks whether two values are equal.
+- **`assertRaises()`:** Checks whether a particular exception is raised.
+- **`setUp()`:** Prepares reusable test data before each test method.
+- **`unittest.mock`:** Simulates external dependencies during testing.
+- **`Mock`:** Creates simulated objects and behaviours.
+- **`patch`:** Temporarily replaces a dependency during a test.
+- **`side_effect`:** Makes a mock raise an exception or produce different behaviours.
+- **`return_value`:** Defines what a mock returns when called.
+
+### Tests implemented
+
+**Response validation tests**
+1. Valid AI response.
+2. Missing required key.
+3. Invalid field type.
+4. Invalid list item.
+
+**API request tests**
+5. Successful AI response.
+6. HTTP error.
+7. Invalid JSON response.
+8. Request timeout.
+
+### Important lesson
+
+Automated tests help identify problems before users encounter them. Mocking allows external API behaviours to be simulated without making actual HTTP requests.
+
+The testing structure follows:
+
+1. Arrange — prepare test data and configure mocks.
+2. Act — execute the function being tested.
+3. Assert — verify the expected result or exception.
+
+### Test result
+
+- Total tests: 8
+- Passed: 8
+- Failed: 0
+
+Command used:
+
+```bash
+python -m unittest -v test_business_assistant.py
+```
+
+### Day 4 outcome
+
+Completed input validation, improved prompt design, structured JSON responses, AI response validation, error handling, and automated testing.
+
+**Day 4 status: Completed.**

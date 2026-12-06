@@ -98,3 +98,14 @@ Built an initial AI Business Assistant for Nigerian small businesses using:
 ### Learning notes
 
 [Day 2 Learning Notes](docs/learning-notes/day-02.md)
+
+
+### Day 4 — Building Reliable AI Applications
+
+- Implemented user input validation.
+- Improved system prompt design for Nigerian small businesses.
+- Introduced structured JSON responses using Ollama's JSON Schema support.
+- Implemented AI response validation.
+- Added error handling for connection failures, timeouts, HTTP errors, and invalid JSON.
+- Created automated unit tests using `unittest`, `Mock`, and `patch`.
+- Successfully passed all 8 automated tests.
