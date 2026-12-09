@@ -87,27 +87,6 @@ def validate_ai_response(answer):
     return answer
 
     
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
 def main():
     conversation_history = [
         {
@@ -118,7 +97,7 @@ def main():
 
     max_char = 1000
     while True:
-        user_prompt = input("How can I help your business today? ").strip()
+        user_prompt = input("How can I help your business today? or Enter exit to quit ").strip()
         if user_prompt.lower() == "exit":
             print("Goodbye!")
             break
