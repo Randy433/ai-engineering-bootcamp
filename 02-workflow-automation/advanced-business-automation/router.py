@@ -1,4 +1,5 @@
 def classify_request(user_request):
+    
     user_request = user_request.lower()
     categories = {
             "Sales": ["sales", "sell", "revenue"],
@@ -15,10 +16,21 @@ def classify_request(user_request):
             ],
             "General": ["advice", "encouragement"]
         }
-    
+    match_categories = []
+
     for category, keywords in categories.items():
         for keyword in keywords:
             if keyword in user_request:
-                return category
+                if category not in match_categories:
+                    match_categories.append(category)
+                break
+
+    if match_categories:
+        return {"success": True, "categories": match_categories, "message": "Categories identified successfully"}
+    else:
+        return {
+    "success": False,
+    "categories": [],
+    "message": "Category not identified"
+}
             
-    return "Category not identified"
